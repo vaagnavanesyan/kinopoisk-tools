@@ -1,0 +1,10 @@
+.export-bookmarks-button {
+  color: #777;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.export-bookmarks-button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

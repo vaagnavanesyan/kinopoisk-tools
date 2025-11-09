@@ -1,6 +1,6 @@
 export default defineContentScript({
-  matches: ['*://*.google.com/*'],
+  matches: ["*://*.kinopoisk.ru/*"],
   main() {
-    console.log('Hello content.');
+    addExportBookmarksButton();
   },
 });
